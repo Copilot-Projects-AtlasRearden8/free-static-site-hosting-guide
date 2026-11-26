@@ -1,0 +1,9 @@
+{
+  "name": "free-static-site-hosting-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline checks for a beginner-friendly static hosting guide",
+  "scripts": {
+    "test": "node --test"
+  }
+}

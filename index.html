@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A plain-English, practical guide to choosing and launching a free static website on GitHub Pages or Cloudflare Pages.">
+  <title>Free Static Site Hosting Guide</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">A practical web guide</a>
+    <nav aria-label="Main navigation">
+      <a href="#compare">Compare</a>
+      <a href="#guides">Step-by-step guides</a>
+      <a href="README.md">About this guide</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <p class="eyebrow">A beginner's field guide</p>
+      <h1>Put your small website online. Keep the hosting bill at zero.</h1>
+      <p class="intro">A calm, practical walkthrough for publishing a portfolio, author page, club site, or project guide with GitHub Pages or Cloudflare Pages.</p>
+      <a class="button" href="docs/choose-a-host.md">Start with the decision guide <span aria-hidden="true">→</span></a>
+      <p class="note">“Free” describes the hosting plans covered here, not every possible cost. A custom domain, for example, is usually a separate purchase.</p>
+    </section>
+
+    <section id="compare" class="section">
+      <p class="eyebrow">At a glance</p>
+      <h2>Two good homes for a simple site</h2>
+      <p>Both hosts can publish a site made from files such as HTML, CSS, images, and JavaScript. Neither requires you to rent a server or write a backend.</p>
+      <div class="comparison">
+        <article class="card">
+          <h3>GitHub Pages</h3>
+          <p>Best when your site lives in a GitHub repository and you want the fewest moving parts. Push a change to the selected branch and GitHub can publish it.</p>
+          <ul>
+            <li>Very direct for plain HTML and CSS</li>
+            <li>Natural fit for a project or author portfolio</li>
+            <li>Custom domains and HTTPS are supported</li>
+          </ul>
+          <a href="docs/github-pages.md">Follow the GitHub Pages walkthrough</a>
+        </article>
+        <article class="card">
+          <h3>Cloudflare Pages</h3>
+          <p>Best when you want a Git-connected deployment dashboard, preview builds, and room to grow into Cloudflare's wider web platform.</p>
+          <ul>
+            <li>Connect a GitHub or GitLab repository</li>
+            <li>Preview changes before they reach production</li>
+            <li>Custom domains and HTTPS are supported</li>
+          </ul>
+          <a href="docs/cloudflare-pages.md">Follow the Cloudflare Pages walkthrough</a>
+        </article>
+      </div>
+      <p class="small-print">Plan features, quotas, and dashboard labels can change. Check each provider's linked official documentation before making a decision that depends on a specific limit.</p>
+    </section>
+
+    <section id="guides" class="section section-tint">
+      <p class="eyebrow">Go at your own pace</p>
+      <h2>Guides you can use in order</h2>
+      <div class="guide-list">
+        <a class="guide-link" href="docs/choose-a-host.md"><span class="guide-number">01</span><span><strong>Choose a host</strong><small>Compare the tradeoffs, costs, and fit for your project.</small></span><span aria-hidden="true">→</span></a>
+        <a class="guide-link" href="docs/github-pages.md"><span class="guide-number">02</span><span><strong>Publish with GitHub Pages</strong><small>Prepare a repository, switch publishing on, and test the live URL.</small></span><span aria-hidden="true">→</span></a>
+        <a class="guide-link" href="docs/cloudflare-pages.md"><span class="guide-number">03</span><span><strong>Publish with Cloudflare Pages</strong><small>Connect a repository, configure a build, and check deployment previews.</small></span><span aria-hidden="true">→</span></a>
+        <a class="guide-link" href="docs/domains-and-maintenance.md"><span class="guide-number">04</span><span><strong>Domains, updates, and troubleshooting</strong><small>Finish carefully and know where to look when a page misbehaves.</small></span><span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="section callout">
+      <h2>One useful boundary</h2>
+      <p>Static hosting serves files; it does not automatically give you a private database, user accounts, or a secure place to store secrets. For a brochure site this is a strength. For a web app that handles private information or payments, it is not the whole solution.</p>
+      <a href="docs/domains-and-maintenance.md#what-static-hosting-does-not-do">Read the boundaries and safety checklist</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made for people launching their first site. Created by Asdale Dynamics, LLC.</p>
+    <p><a href="LICENSE">MIT License</a> · <a href="README.md">Project notes</a></p>
+  </footer>
+</body>
+</html>
